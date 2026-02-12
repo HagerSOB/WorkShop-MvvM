@@ -1,4 +1,5 @@
 class AppImages {
   /// home
-  static const String logo = 'assets/images/logo1.png';
+  static const String gold = "assets/images/gold.png";
+  static const String silver = "assets/images/silver.png";
 }
